@@ -1,1 +1,1 @@
-[Website](https://ghorbanzade.github.io/sloth) | [Twitter](https://twitter.com/ghorbanzade)
+**Pejman Ghorbanzade [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0) 2016**
